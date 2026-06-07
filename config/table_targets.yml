@@ -1,0 +1,54 @@
+# Paper anchor targets from Chen, Cho, Dou & Lev (2022, JAR).
+# All numbers below were verified directly against the PDF text by Claude on 2026-06-06.
+# Citations point to where each number appears.
+paper:
+  citation: "Chen, X., Cho, Y.H., Dou, Y., Lev, B. (2022). Predicting Future Earnings Changes Using Machine Learning and Detailed Financial Data. Journal of Accounting Research 60(2)."
+
+  table1_sample_selection:                 # Table 1, p.479 (Number of Submissions)
+    xbrl_10k_10ka_ibes_proforma: 10073
+    plus_crsp_price: 8381
+    plus_nonzero_total_assets: 8358
+    final_most_recent_as_of_fye_plus_3m: 8149
+
+  table2_panel_a_calendar_distribution:     # Table 2 Panel A, p.480 (XBRL filings by calendar period)
+    "2012Q3-2012Q4": 119
+    "2013Q1-2013Q4": 1206
+    "2014Q1-2014Q4": 1304
+    "2015Q1-2015Q4": 1375
+    "2016Q1-2016Q4": 1371
+    "2017Q1-2017Q4": 1460
+    "2018Q1": 1314
+    total: 8149
+
+  # Test universe (out-of-sample test years 2015-2018, footnote 29).
+  # Drift-adjusted counts: Table 5 Panel A, p.492.
+  table5_test_universe:
+    observations: 5520
+    drift_earnings_increases: 2552         # Table 5 Panel A
+    drift_earnings_decreases: 2968         # Table 5 Panel A
+    # No-drift counts for the same test universe: Online Appendix Table A11, p.14.
+    no_drift_earnings_increases: 3698
+    no_drift_earnings_decreases: 1822
+
+  # Full 2012-2018 sample direction counts: footnote 22, p.488.
+  full_sample_direction_counts:
+    drift_increases: 3610
+    drift_decreases: 4539
+    no_drift_increases: 5418
+    no_drift_decreases: 2731
+
+  # Analyst-forecast benchmark AUC/SAR.
+  # Drift-adjusted main: Table 5 Panel B row 3, p.493 (AUC 65.09, SAR 3.38).
+  # No-drift and consensus variants: footnote 34, p.498.
+  analyst_benchmarks:
+    drift_all_forecasts_auc: 0.6509
+    drift_all_forecasts_sar: 0.0338
+    no_drift_all_forecasts_auc: 0.6471
+    no_drift_all_forecasts_sar: 0.0393
+    consensus_median_auc: 0.6362
+    consensus_median_sar: 0.0249
+
+  # ML model AUCs (test sample), Table 5 Panel A, p.492.
+  table5_panel_a_context:
+    xbrl_rf_auc: 0.6752
+    xbrl_sgb_auc: 0.6754

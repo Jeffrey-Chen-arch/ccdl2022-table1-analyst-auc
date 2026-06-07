@@ -1,0 +1,11 @@
+n_tickers_requested_main=2328
+n_tickers_requested_name_recovery_diagnostic=26
+raw_rows=4070060
+rows_measure_eps=4070060
+rows_value_nonmissing=4070060
+rows_fpi_1=574338
+unique_tickers_in_extract=2350
+min_anndats=2012-09-24 00:00:00
+max_anndats=2018-06-06 00:00:00
+min_fpedats=2013-05-31 00:00:00
+max_fpedats=2019-02-28 00:00:00

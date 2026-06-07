@@ -1,0 +1,9 @@
+coverage_type,bucket,firmyears,paper_test_firmyears,share,mean_forecasts,mean_analysts
+forecasts,1,1104,741,0.1775,1.0,1.0
+forecasts,2,693,467,0.1115,2.0,1.91
+forecasts,3-4,963,646,0.1549,3.43,3.23
+forecasts,5+,3458,2310,0.5561,14.92,11.67
+analysts,1,1166,780,0.1875,1.05,1.0
+analysts,2,719,483,0.1156,2.14,2.0
+analysts,3-4,1083,728,0.1742,3.83,3.46
+analysts,5+,3250,2173,0.5227,15.53,12.17

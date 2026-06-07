@@ -1,0 +1,8 @@
+check,n_total,n_fail,n_missing,status,note
+form_in_10K_10KA,8149,0,0,PASS,non-10-K forms among official adsh
+base_period_end_ge_2012-06-15,8149,0,0,PASS,
+filed_date_in_2012-06-15_2018-03-31,8149,0,0,PASS,filed-date window (vintage-sensitive)
+formation_date_not_missing,8149,0,0,PASS,
+base_fyear_sec_not_missing,8149,0,0,PASS,fy from FSDS or derived for recovered rows (see base_fyear_source)
+fp_not_missing,8149,0,0,PASS,
+filed_date_le_formation_date,8149,1,0,CHECK,"official adsh retained; violations flagged for later sensitivity, not dropped"

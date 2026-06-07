@@ -1,0 +1,10 @@
+step,forecast_rows,firmyears,paper_test_firmyears,drop_forecasts,drop_firmyears,drop_paper_test_firmyears,notes
+eligible_forecast_main_base,,7960,5385,,,,deterministic + valid actuals + base known by window start
+same_ticker,16669656,7956,5381,,,,
+value_nonmissing,16669656,7956,5381,0,0,0,
+fpi_1,2350720,7955,5380,14318936,1,1,
+target_fpedats_within_31d,416015,7942,5369,1934705,13,11,
+in_firm_specific_window,57393,6218,4164,358622,1724,1205,
+forecast_before_actual_t1,57393,6218,4164,0,0,0,
+base_actual_known,57393,6218,4164,0,0,0,
+final_valid_forecasts_main,57393,6218,4164,,,,MAIN

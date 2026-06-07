@@ -1,0 +1,10 @@
+metric,N,N_paper_test,notes
+official_adsh,8149,5520,
+deterministic_ticker,7992,5405,
+has_both_actuals,8053,5454,
+eligible_actuals_main,7961,5386,
+eligible_actuals_main_no_late_base_actual,7960,5385,
+eligible_forecast_main,7960,5385,PRIMARY forecast base
+eligible_forecast_name_recovery_diagnostic,8052,5453,diagnostic only
+filed_after_formation,1,1,
+late_base_actual_cases,1,1,

@@ -1,0 +1,4 @@
+spec,N,paper_test_target_N,issue,recommended_interpretation
+S02_paper_main_drift_score_drift_label,3350,5520,full-four-year IBES drift history available only for subset,diagnostic only; not a clean replication of Table 5 Panel B
+S04b_paper_consensus_like_median_score_drift_label,3350,5520,same drift-label coverage restriction,diagnostic only
+summary_consensus_drift_label,4160,5520,uses Summary consensus and drift label but not individual-forecast proportion,"closest consensus diagnostic, not individual analyst benchmark"

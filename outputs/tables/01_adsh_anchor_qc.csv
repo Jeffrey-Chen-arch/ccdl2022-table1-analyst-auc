@@ -1,0 +1,11 @@
+check,actual,expected,critical,pass
+row_count,8149,8149,True,True
+unique_adsh,8149,8149,True,True
+bad_format_count,0,0,True,True
+accession_year_2012,119,119,False,True
+accession_year_2013,1206,1206,False,True
+accession_year_2014,1304,1304,False,True
+accession_year_2015,1375,1375,False,True
+accession_year_2016,1371,1371,False,True
+accession_year_2017,1460,1460,False,True
+accession_year_2018,1314,1314,False,True

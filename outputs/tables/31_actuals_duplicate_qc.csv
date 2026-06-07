@@ -1,0 +1,5 @@
+metric,value
+ticker_pends_groups_with_multiple_rows,0
+ticker_pends_groups_with_conflicting_values,0
+within_period_duplicate_rule,latest_announcement_date
+nearest_period_tie_rule,lowest_absdays_then_latest_announcement_date

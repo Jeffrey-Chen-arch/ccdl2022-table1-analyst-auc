@@ -1,0 +1,5 @@
+sample,direction,paper_N,paper_increases,paper_non_increases,paper_increase_rate,our_N_with_both_actuals,our_increases,our_non_increases,our_increase_rate,our_missing_from_anchor,det+proposed_N,det+proposed_increases,det+proposed_non_increases
+full_8149,no_drift,8149,5418,2731,0.6649,7961,5312,2649,0.6673,188,8053,5367,2686
+full_8149,drift,8149,3610,4539,0.443,6221,3412,2809,0.5485,1928,6300,3458,2842
+paper_test_5520,no_drift,5520,3698,1822,0.6699,5386,3625,1761,0.673,134,5454,3670,1784
+paper_test_5520,drift,5520,2552,2968,0.4623,4166,2392,1774,0.5742,1354,4226,2429,1797

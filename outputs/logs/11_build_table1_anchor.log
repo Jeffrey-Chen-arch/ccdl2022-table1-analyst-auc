@@ -1,0 +1,12 @@
+official_adsh_N=8149
+matched_in_current_fsds_N=8107
+recovered_via_edgar_N=42 (expected 42)
+total_with_sec_metadata_N=8149
+missing_after_recovery_N=0
+duplicate_sec_sub_adsh_N=0
+Table2 accession-year all PASS: True
+Table2 filed-date all PASS: True
+out_of_table2_range_filed_dates: 0
+paper_test accession_year N=5520 (expect 5520)
+paper_test filed_date N=5520 (expect 5520)
+filed_date_gt_formation_date cases: 1

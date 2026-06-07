@@ -1,0 +1,5 @@
+score_spec,common_sample_N,common_sample_AUC
+raw_all_forecasts,4157,0.8141
+raw_latest_per_analyst,4157,0.8131
+raw_median_consensus,4157,0.7729
+raw_all_forecasts_exact,4157,0.8141

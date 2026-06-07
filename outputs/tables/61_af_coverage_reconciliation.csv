@@ -1,0 +1,9 @@
+sample,N_full,N_paper_test,notes
+official_adsh_full,8149,5520,
+paper_test_universe,5520,5520,"target test universe = 5,520"
+deterministic_ibes_ticker,7992,5405,
+actuals_eligible_both,7961,5386,
+actuals_eligible_no_late_base,7960,5385,
+raw_score_available,6218,4164,current S01 analyst-covered sample
+drift_score_available,5061,3350,
+missing_raw_score_among_actual_eligible,1742,1221,actual-eligible but no in-window analyst forecast

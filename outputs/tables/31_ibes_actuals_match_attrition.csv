@@ -1,0 +1,7 @@
+step,N_adsh,N_paper_test,notes
+official_adsh,8149,5520,
+has_ibes_ticker_deterministic,7992,5405,
++actual_eps_t (<=31d),7984,5399,
++actual_eps_t1 (<=31d),7961,5386,MAIN actuals sample
++drift_full4_available,6221,4166,
+(diag) ticker incl name-recovery + both actuals,8053,5454,deterministic + proposed name-recovery

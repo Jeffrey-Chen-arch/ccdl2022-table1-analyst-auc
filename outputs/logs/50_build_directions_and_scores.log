@@ -1,0 +1,7 @@
+raw_all_forecasts: firmyears=6218 paper_test=4164 mean_score=0.7355
+drift_all_forecasts: firmyears=5061 paper_test=3350 mean_score=0.5599
+raw_latest_per_analyst: firmyears=6218 paper_test=4164 mean_score=0.7338
+raw_median_consensus: firmyears=6218 paper_test=4164 mean_score=0.7404
+drift_median_consensus: firmyears=6218 paper_test=4164 mean_score=0.5578
+raw_all_forecasts_exact: firmyears=6211 paper_test=4157 mean_score=0.7355
+raw_all_forecasts_target_only: firmyears=6384 paper_test=4284 mean_score=0.4497

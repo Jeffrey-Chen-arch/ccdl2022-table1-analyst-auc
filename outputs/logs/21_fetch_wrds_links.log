@@ -1,0 +1,8 @@
+input_anchor_ciks: rows=2381 keys=2381
+comp.company(by cik): rows=2348 keys=2348
+comp.funda(by cik): rows=20666 keys=2337
+comp.funda(by gvkey): rows=20666 keys=2337
+crsp.ccmxpf_lnkhist: rows=2874 keys=2570
+wrdsapps.ibcrsphist(main): rows=3926 keys=2476
+wrdsapps_link_crsp_ibes.ibcrsphist(alt): rows=3926 keys=2476
+CIK coverage: company=2348 funda=2337 union=2348 neither=33

@@ -1,0 +1,8 @@
+check,N_total,N_pass,N_fail,status
+valid_forecasts_in_window,57393,57393,0,PASS
+valid_forecasts_target_within_31d,57393,57393,0,PASS
+valid_forecasts_before_actual_t1,57393,57393,0,PASS
+valid_forecasts_base_actual_known,57393,57393,0,PASS
+valid_forecasts_have_nonmissing_value,57393,57393,0,PASS
+valid_forecasts_deterministic_only,57393,57393,0,PASS
+valid_forecasts_fpi_1,57393,57393,0,PASS

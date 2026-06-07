@@ -1,0 +1,5 @@
+category,N,N_paper_test,notes
+missing_eps_t,8,6,deterministic; no IBES annual EPS_t within 31d
+missing_eps_t1_all,29,18,deterministic; no IBES annual EPS_t+1 within 31d
+missing_eps_t1_given_t,23,13,has EPS_t but missing EPS_t+1
+missing_both,6,5,missing both EPS_t and EPS_t+1

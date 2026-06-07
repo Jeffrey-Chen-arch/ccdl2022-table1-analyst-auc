@@ -1,0 +1,7 @@
+reason,forecast_rows,firmyears,paper_test_firmyears,notes
+not_fpi1_after_value_filter,14318936,7956,5381,dropped: not a FY1 (FPI=1) forecast
+fpi1_not_target31_any_date,1934705,7949,5379,FPI=1 but fpedats not within 31d of FY t+1
+fpi1_target31_outside_window,358622,7935,5364,FPI=1 + target-aligned but outside firm-specific window
+fpi1_target31_in_window_post_actual_t1,0,0,0,would-be valid but on/after t+1 actual (expect 0)
+fpi1_target31_in_window_base_actual_not_known,0,0,0,would-be valid but EPS_t not yet public (expect 0)
+target31_in_window_non_fpi1_diagnostic,49258,6017,4044,NOT excluded from S07; target-aligned non-FPI1

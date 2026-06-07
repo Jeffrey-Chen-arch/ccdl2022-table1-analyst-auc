@@ -1,0 +1,5 @@
+statsum_rows=125348
+consensus_covered=7933
+paper_test_covered=5373
+{'sample': 'full_covered', 'auc_raw_consensus_raw_label': 0.7267, 'N_raw_raw': 7933, 'auc_raw_consensus_drift_label': 0.6579, 'N_raw_drift': 6211, 'auc_drift_consensus_drift_label': 0.7824, 'N_drift_drift': 6211, 'paper_consensus_anchor': 0.6362}
+{'sample': 'paper_test', 'auc_raw_consensus_raw_label': 0.7355, 'N_raw_raw': 5373, 'auc_raw_consensus_drift_label': 0.6728, 'N_raw_drift': 4160, 'auc_drift_consensus_drift_label': 0.7926, 'N_drift_drift': 4160, 'paper_consensus_anchor': 0.6362}

@@ -1,0 +1,10 @@
+tickers_requested=2362
+annual_eps_rows=27157
+distinct_tickers_with_actuals=2362
+pends_min=2007-01-31 00:00:00
+pends_max=2020-12-31 00:00:00
+value_missing=1677
+curr_act_USD=27144
+curr_act_EUR=6
+curr_act_CAD=6
+curr_act_AUD=1

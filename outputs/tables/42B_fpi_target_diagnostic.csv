@@ -1,0 +1,6 @@
+spec,forecast_rows,firmyears,paper_test_firmyears,notes
+FPI1_target31_in_window_main,57393,6218,4164,MAIN analyst-AUC sample
+target31_in_window_any_fpi,106651,6384,4284,S07 sensitivity: drop FPI=1 requirement
+target31_in_window_fpi_not_1,49258,6017,4044,in-window target-aligned but FPI!=1
+FPI1_in_window_but_target_not31,0,0,0,in-window FPI=1 with fpedats not within 31d
+FPI1_any_date_but_target_not31,1934705,7949,5379,FPI=1 anywhere in pull window not target-aligned

@@ -1,0 +1,23 @@
+item,value,status,required_for,note
+root,<project_root>,PASS,Phase0-1,
+python_version,3.12.10,PASS,Phase0-1,
+platform,Windows-11-10.0.26200-SP0,PASS,Phase0-1,
+ccdl_zip,<project_root>\references\CCDL-datasheet-code-and-identifiers.zip,PASS,Phase1,
+online_appendix,<project_root>\references\CCDL-online-appendix.pdf,PASS,reference,
+paper_pdf,<project_root>\references\Chen_Cho_Dou_Lev_2022_JAR.pdf,PASS,reference,
+pkg::pandas,2.2.3,PASS,Phase0-2,
+pkg::numpy,2.4.6,PASS,Phase0-2,
+pkg::pyarrow,24.0.0,PASS,Phase0-2,
+pkg::yaml,6.0.3,PASS,Phase0-2,
+pkg::dotenv,present,PASS,Phase0-2,
+pkg::openpyxl,3.1.5,PASS,Phase0-2,
+pkg::sklearn,1.9.0,PASS,Phase9,
+pkg::scipy,1.17.1,PASS,Phase9,
+pkg::wrds,present,PASS,Phase20+,
+pkg::duckdb,1.5.3,PASS,later,
+pkg::xlsxwriter,3.2.9,PASS,Phase11,
+pkg::matplotlib,3.10.9,PASS,Phase11,
+.env_present,True,PASS,Phase2+,needed for SEC (Phase2) and WRDS (Phase20+)
+SEC_USER_AGENT_set,True,PASS,Phase2,required before SEC downloads
+WRDS_USERNAME_set,True,PASS,Phase20+,required before WRDS extraction
+WRDS_PASSWORD_set,True,PASS,Phase20+,

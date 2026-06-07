@@ -1,0 +1,4 @@
+target_match_rule,forecast_rows,firmyears,paper_test_firmyears,median_absdays,p95_absdays,max_absdays
+exact_fpedats,57315,6211,4157,0.0,0.0,0
+within_7_days,57393,6218,4164,0.0,0.0,3
+within_31_days,57393,6218,4164,0.0,0.0,3

@@ -1,0 +1,8 @@
+metric,value
+main_table,wrdsapps.ibcrsphist
+alt_table,wrdsapps_link_crsp_ibes.ibcrsphist
+adsh_linked_score2_main,7992
+adsh_linked_score2_alt,7992
+adsh_both_tables_linked,7992
+adsh_ticker_agree,7992
+adsh_ticker_disagree,0

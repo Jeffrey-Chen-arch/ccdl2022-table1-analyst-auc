@@ -1,0 +1,6 @@
+step,N_adsh,N_unique_sec_cik,N_gvkey,N_permno,N_ibes_ticker,N_paper_test,delta_from_previous,notes,dropped_from_previous
+official_adsh,8149,2381,8040,7997,7992,5520,0,,0
++gvkey_clean,8040,2348,8040,7997,7992,5444,0,funda-by-cik nearest datadate (<=90d) + company fallback; 1 out-of-tolerance excluded,109
++ccm_permno_main,7997,2336,7997,7997,7992,5410,0,CCM LC/LU + P/C valid at formation,43
++ibes_ticker_permno_score2 (MAIN),7992,2335,7992,7992,7992,5405,0,permno->ticker score<=2 (deterministic linking result),5
+(proposed) +name_recovery,8085,2360,8011,7992,7992,5474,93,PROPOSED diagnostic: +93 adsh via strict SEC-name->IBES cname (pending sign-off; NOT in main),0

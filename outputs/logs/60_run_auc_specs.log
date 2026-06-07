@@ -1,0 +1,7 @@
+S01_yiwei_main_raw_all_paper_test: AUC=0.8139 N=4164 anchor=0.6471
+S02_chen_drift_all_paper_test: AUC=0.8631 N=3350 anchor=0.6509
+S03_raw_latest_per_analyst_paper_test: AUC=0.813 N=4164 anchor=None
+S04_raw_median_consensus_paper_test: AUC=0.7726 N=4164 anchor=0.6362
+S05_raw_all_full_sample: AUC=0.8061 N=6218 anchor=None
+S06_raw_all_exact_target_paper_test: AUC=0.8141 N=4157 anchor=None
+S07_raw_target_only_any_fpi_paper_test: AUC=0.7757 N=4284 anchor=None

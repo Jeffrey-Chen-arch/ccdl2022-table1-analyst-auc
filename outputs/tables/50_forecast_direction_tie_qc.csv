@@ -1,0 +1,3 @@
+direction_type,n_forecasts,n_missing,n_ties,tie_rule
+forecast_direction_raw,57393,0,471,non_increase
+forecast_direction_drift,57393,6502,78,non_increase

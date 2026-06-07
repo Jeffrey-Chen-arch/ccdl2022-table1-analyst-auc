@@ -1,0 +1,7 @@
+spec,N,N_with_score,N_missing_score,increase_rate,AUC,notes
+covered_only,4164,4164,0,0.6792,0.8139,diagnostic only; not a main result
+missing_score_0_5_neutral,5385,4164,1221,0.6732,0.7851,diagnostic only; not a main result
+missing_score_year_mean,5385,4164,1221,0.6732,0.7904,diagnostic only; not a main result
+missing_score_global_mean,5385,4164,1221,0.6732,0.7889,diagnostic only; not a main result
+missing_score_0,5385,4164,1221,0.6732,0.7315,diagnostic only; not a main result
+missing_score_1,5385,4164,1221,0.6732,0.7298,diagnostic only; not a main result

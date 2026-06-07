@@ -1,0 +1,8 @@
+spec_id,score_spec,y_col,N,N_firms,N_actual_increase,N_actual_nonincrease,increase_rate,mean_score,median_score,mean_n_forecasts,median_n_forecasts,AUC,auc_boot_se,ci_low,ci_high,n_boot_used,paper_anchor_auc,paper_anchor_label,notes
+S01_main_raw_all_paper_test,raw_all_forecasts,actual_direction_raw,4164,1726,2828,1336,0.6792,0.7313,1.0,9.31,5.0,0.8139,0.0074,0.7994,0.8284,10000,0.6471,no-drift footnote 34,MAIN (raw / no-drift task-specific definition)
+S02_chen_drift_all_paper_test,drift_all_forecasts,actual_direction_drift,3350,1360,1926,1424,0.5749,0.575,0.875,10.2,6.0,0.8631,0.0068,0.8489,0.8757,2000,0.6509,Table 5 Panel B drift-adjusted,Chen-style diagnostic
+S03_raw_latest_per_analyst_paper_test,raw_latest_per_analyst,actual_direction_raw,4164,1726,2828,1336,0.6792,0.73,1.0,7.43,5.0,0.813,0.0076,0.7984,0.8277,2000,,,aggregation sensitivity
+S04_raw_median_consensus_paper_test,raw_median_consensus,actual_direction_raw,4164,1726,2828,1336,0.6792,0.7356,1.0,9.31,5.0,0.7726,0.0073,0.7583,0.7869,2000,0.6362,footnote 34 consensus/median,consensus diagnostic
+S05_raw_all_full_sample,raw_all_forecasts,actual_direction_raw,6218,2016,4209,2009,0.6769,0.7355,1.0,9.23,5.0,0.8061,0.0063,0.7936,0.818,2000,,,full covered sample reference
+S06_raw_all_exact_target_paper_test,raw_all_forecasts_exact,actual_direction_raw,4157,1723,2824,1333,0.6793,0.7313,1.0,9.3,5.0,0.8141,0.0074,0.7986,0.8283,2000,,,exact fpedats target sensitivity
+S07_raw_target_only_any_fpi_paper_test,raw_all_forecasts_target_only,actual_direction_raw,4284,1767,2909,1375,0.679,0.4493,0.5,16.79,10.0,0.7757,0.0089,0.7577,0.7928,2000,,,target-only (drop FPI=1) sensitivity

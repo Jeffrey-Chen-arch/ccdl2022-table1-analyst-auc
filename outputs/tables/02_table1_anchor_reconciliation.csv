@@ -1,0 +1,8 @@
+metric,value,expected,status,note
+official_adsh_N,8149,8149,PASS,
+matched_in_current_fsds_N,8107,,INFO,current SEC FSDS coverage (vintage-dependent)
+recovered_via_edgar_N,42,42,PASS,expected = official - current_fsds
+total_with_sec_metadata_N,8149,8149,PASS,
+missing_after_recovery_N,0,0,PASS,
+duplicate_sec_sub_adsh_N,0,0,PASS,
+duplicate_sec_sub_rows_N,0,0,PASS,

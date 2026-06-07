@@ -1,0 +1,23 @@
+[PASS] root: C:\Users\18925\Desktop\research\Yiwei Dou\6.6 复现table1 (needed: Phase0-1)
+[PASS] python_version: 3.12.10 (needed: Phase0-1)
+[PASS] platform: Windows-11-10.0.26200-SP0 (needed: Phase0-1)
+[PASS] ccdl_zip: C:\Users\18925\Desktop\research\Yiwei Dou\6.6 复现table1\references\CCDL-datasheet-code-and-identifiers.zip (needed: Phase1)
+[PASS] online_appendix: C:\Users\18925\Desktop\research\Yiwei Dou\6.6 复现table1\references\CCDL-online-appendix.pdf (needed: reference)
+[PASS] paper_pdf: C:\Users\18925\Desktop\research\Yiwei Dou\6.6 复现table1\references\Chen_Cho_Dou_Lev_2022_JAR.pdf (needed: reference)
+[PASS] pkg::pandas: 2.2.3 (needed: Phase0-2)
+[PASS] pkg::numpy: 2.4.6 (needed: Phase0-2)
+[PASS] pkg::pyarrow: 24.0.0 (needed: Phase0-2)
+[PASS] pkg::yaml: 6.0.3 (needed: Phase0-2)
+[PASS] pkg::dotenv: present (needed: Phase0-2)
+[PASS] pkg::openpyxl: 3.1.5 (needed: Phase0-2)
+[PASS] pkg::sklearn: 1.9.0 (needed: Phase9)
+[PASS] pkg::scipy: 1.17.1 (needed: Phase9)
+[PASS] pkg::wrds: present (needed: Phase20+)
+[PASS] pkg::duckdb: 1.5.3 (needed: later)
+[PASS] pkg::xlsxwriter: 3.2.9 (needed: Phase11)
+[PASS] pkg::matplotlib: 3.10.9 (needed: Phase11)
+[PASS] .env_present: True (needed: Phase2+) needed for SEC (Phase2) and WRDS (Phase20+)
+[PASS] SEC_USER_AGENT_set: True (needed: Phase2) required before SEC downloads
+[PASS] WRDS_USERNAME_set: True (needed: Phase20+) required before WRDS extraction
+[PASS] WRDS_PASSWORD_set: True (needed: Phase20+)
+SUMMARY: PASS=22 WARN=0 FAIL=0

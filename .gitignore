@@ -1,0 +1,70 @@
+# Credentials and environment
+.env
+.venv/
+
+# Python ephemera
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# All data (raw / interim / processed / metadata) is excluded by policy.
+# See DATA_ACCESS.md and PRIVATE_DATA_NOT_INCLUDED.md.
+data/
+
+# Binary / row-level data formats are never committed.
+*.parquet
+*.feather
+*.pkl
+*.sas7bdat
+
+# Row-level audit files (firm-year/forecast-level with WRDS-derived identifiers).
+# Aggregate counts that matter are in outputs/tables/.
+outputs/audit/
+
+# Dated deliverable zips — too large/redundant for the repo. If a versioned release is needed,
+# attach the relevant zip as a GitHub Release.
+deliverables/
+
+# Scratch directories from initial exploration.
+ccdl_extracted/
+extracted_txt/
+
+# Journal-copyrighted PDFs and prior IBES-derived deliverables (private).
+references/Chen_Cho_Dou_Lev_2022_JAR.pdf
+references/CCDL-online-appendix.pdf
+references/CCDL-datasheet-code-and-identifiers.zip
+references/apr22_prior_report/
+# Also exclude the original source files at the repo root (Chen paper PDF, online appendix
+# PDF, supplement zip, and the student's April-22 prior deliverables that were dropped here
+# as inputs to this project).
+/J of Accounting Research*.pdf
+/CCDL-online-appendix.pdf
+/CCDL-datasheet-code-and-identifiers.zip
+/Analysts_Earnings_Forecast_AUC_Report_FINAL*.pdf
+/AUC_results_tables*.xlsx
+/MASTER_TABLE_professor_ready*.csv
+/07_quality_checks*.csv
+
+# Final memo + workbook are pushed manually after they are finalized.
+# (Aggregate CSVs that back them are committed; the headline deliverables are added later.)
+outputs/memo/Final_Analyst_AUC_Reconciliation_Memo.md
+outputs/memo/Final_Analyst_AUC_Reconciliation_Memo.html
+outputs/memo/Final_Analyst_AUC_Reconciliation_Memo.pdf
+outputs/memo/PDF_NOT_GENERATED_NOTE.txt
+outputs/tables/Final_Analyst_AUC_Reconciliation_Workbook.xlsx
+
+# Email drafts are private.
+outputs/memo/email_final_delivery.txt
+outputs/memo/email_to_yiwei_final_delivery.txt
+
+# Final submission directory (manually populated PDFs, etc.).
+submit/
+
+# Editor / OS noise
+.claude/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/references/ccdl_package_extracted/*.pdf

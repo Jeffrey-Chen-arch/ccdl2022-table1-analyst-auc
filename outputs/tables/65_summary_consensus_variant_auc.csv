@@ -1,0 +1,7 @@
+variant,forecast_field,snapshot_rule,N_raw_label,AUC_raw_label,N_drift_label,AUC_drift_label,paper_consensus_anchor,abs_gap_to_06362
+medest_latest_statpers,medest,latest_statpers,5373,0.7355,4160,0.6728,0.6362,0.0366
+medest_earliest_statpers,medest,earliest_statpers,5373,0.7355,4160,0.6728,0.6362,0.0366
+medest_closest_to_formation_plus_1m,medest,closest_to_formation_plus_1m,5373,0.7355,4160,0.6728,0.6362,0.0366
+meanest_latest_statpers,meanest,latest_statpers,5373,0.7341,4160,0.6728,0.6362,0.0366
+meanest_earliest_statpers,meanest,earliest_statpers,5373,0.7341,4160,0.6728,0.6362,0.0366
+meanest_closest_to_formation_plus_1m,meanest,closest_to_formation_plus_1m,5373,0.7341,4160,0.6728,0.6362,0.0366

@@ -1,0 +1,8 @@
+official_adsh_full: full=8149 paper_test=5520
+paper_test_universe: full=5520 paper_test=5520
+deterministic_ibes_ticker: full=7992 paper_test=5405
+actuals_eligible_both: full=7961 paper_test=5386
+actuals_eligible_no_late_base: full=7960 paper_test=5385
+raw_score_available: full=6218 paper_test=4164
+drift_score_available: full=5061 paper_test=3350
+missing_raw_score_among_actual_eligible: full=1742 paper_test=1221

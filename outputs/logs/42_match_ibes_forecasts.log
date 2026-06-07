@@ -1,0 +1,9 @@
+same_ticker: rows=16669656 firmyears=7956 paper_test=5381
+value_nonmissing: rows=16669656 firmyears=7956 paper_test=5381
+fpi_1: rows=2350720 firmyears=7955 paper_test=5380
+target_fpedats_within_31d: rows=416015 firmyears=7942 paper_test=5369
+in_firm_specific_window: rows=57393 firmyears=6218 paper_test=4164
+forecast_before_actual_t1: rows=57393 firmyears=6218 paper_test=4164
+base_actual_known: rows=57393 firmyears=6218 paper_test=4164
+valid_firmyears=6218 (paper_test=4164)
+coverage=6218/7960

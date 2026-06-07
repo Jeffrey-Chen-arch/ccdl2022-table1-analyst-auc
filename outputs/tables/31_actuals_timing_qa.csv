@@ -1,0 +1,9 @@
+check,denominator,N_total,N_pass,N_fail,status
+actual_eps_t_nonmissing,deterministic_linked,7992,7984,8,CHECK
+actual_eps_t1_nonmissing,deterministic_linked,7992,7963,29,CHECK
+actual_t_announced_by_formation,deterministic_with_eps_t,7984,7983,1,CHECK
+actual_t_announced_by_forecast_window_start,deterministic_with_eps_t,7984,7983,1,CHECK
+actual_t1_after_formation,deterministic_with_eps_t1,7963,7963,0,PASS
+period_match_absdays_t_le_31,deterministic_with_eps_t,7984,7984,0,PASS
+period_match_absdays_t1_le_31,deterministic_with_eps_t1,7963,7963,0,PASS
+drift_full4_available,deterministic_with_both_actuals,7961,6221,1740,CHECK

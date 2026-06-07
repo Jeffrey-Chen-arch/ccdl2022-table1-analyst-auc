@@ -1,0 +1,7 @@
+item,value,implication
+public_code_reads_af_csv,TRUE,af.csv is an unpublished analyst-score intermediate
+public_code_merges_by,TICKER + forecast_period,"paper analyst score appears keyed by ticker-target period, not by adsh"
+public_code_merge_type,all = F inner merge,final matrix requires an af.csv match before finalMatrix.csv is written
+our_detail_issue_date_score_coverage_paper_test,4164,our Detail issue-date reconstruction may under-cover the author's af.csv construction
+paper_test_actual_eligible,5385,current actual-eligible denominator before analyst-score coverage
+missing_detail_score_paper_test,1221,these observations may still have an af.csv score under the authors' construction

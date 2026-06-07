@@ -1,0 +1,8 @@
+score_spec,firmyears,paper_test_firmyears,mean_score,median_score,mean_n_forecasts,median_n_forecasts,mean_n_analysts,median_n_analysts
+raw_all_forecasts,6218,4164,0.7355,1.0,9.23,5.0,7.38,5.0
+drift_all_forecasts,5061,3350,0.5599,0.8,10.06,6.0,7.98,6.0
+raw_latest_per_analyst,6218,4164,0.7338,1.0,7.38,5.0,7.38,5.0
+raw_median_consensus,6218,4164,0.7404,1.0,9.23,5.0,7.38,5.0
+drift_median_consensus,6218,4164,0.5578,1.0,9.23,5.0,7.38,5.0
+raw_all_forecasts_exact,6211,4157,0.7355,1.0,9.23,5.0,7.38,5.0
+raw_all_forecasts_target_only,6384,4284,0.4497,0.5,16.71,10.0,7.9,5.0

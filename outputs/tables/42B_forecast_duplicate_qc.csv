@@ -1,0 +1,3 @@
+duplicate_key,N_duplicate_rows,N_duplicate_groups,N_affected_firmyears,recommendation
+key_1_no_time,14,7,7,drop exact duplicates in Stage 6 if key_2 duplicates remain
+key_2_with_time,0,0,0,drop exact duplicates in Stage 6 if key_2 duplicates remain

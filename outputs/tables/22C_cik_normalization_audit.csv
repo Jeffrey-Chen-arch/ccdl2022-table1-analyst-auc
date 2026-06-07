@@ -1,0 +1,4 @@
+variant,n_anchor_ciks,n_in_comp_company,n_in_comp_funda,n_in_union,n_recovered_by_funda_only
+padded_10,2381,2348,2337,2348,0
+unpadded_string,2381,0,0,0,0
+numeric_cast,2381,2348,2337,2348,0

@@ -1,0 +1,8 @@
+extract,n_rows,n_keys,key
+input_anchor_ciks,2381,2381,sec_cik_10
+comp.company(by cik),2348,2348,gvkey
+comp.funda(by cik),20666,2337,gvkey
+comp.funda(by gvkey),20666,2337,gvkey
+crsp.ccmxpf_lnkhist,2874,2570,permno
+wrdsapps.ibcrsphist(main),3926,2476,ibes_ticker
+wrdsapps_link_crsp_ibes.ibcrsphist(alt),3926,2476,ibes_ticker

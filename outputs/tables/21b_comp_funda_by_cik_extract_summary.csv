@@ -1,0 +1,7 @@
+metric,value
+distinct_anchor_ciks,2381
+ciks_in_comp_company,2348
+ciks_in_comp_funda,2337
+ciks_in_company_or_funda,2348
+ciks_recovered_by_funda_only,0
+ciks_in_neither_compustat_table,33

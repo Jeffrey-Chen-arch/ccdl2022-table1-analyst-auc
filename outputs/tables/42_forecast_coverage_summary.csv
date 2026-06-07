@@ -1,0 +1,2 @@
+sample,N_eligible_actuals,N_with_at_least_1_valid_forecast,coverage_rate,N_paper_test_eligible_actuals,N_paper_test_with_at_least_1_valid_forecast,paper_test_coverage_rate,mean_forecasts_per_firmyear,median_forecasts_per_firmyear,mean_analysts_per_firmyear,median_analysts_per_firmyear
+deterministic_main,7960,6218,0.7812,5385,4164,0.7733,9.23,5.0,7.38,5.0

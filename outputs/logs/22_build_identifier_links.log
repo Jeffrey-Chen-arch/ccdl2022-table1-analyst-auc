@@ -1,0 +1,8 @@
+official_adsh: N_adsh=8149 gvkey=8040 permno=7997 ibes=7992 paper_test=5520
++gvkey_clean: N_adsh=8040 gvkey=8040 permno=7997 ibes=7992 paper_test=5444
++ccm_permno_main: N_adsh=7997 gvkey=7997 permno=7997 ibes=7992 paper_test=5410
++ibes_ticker_permno_score2 (MAIN): N_adsh=7992 gvkey=7992 permno=7992 ibes=7992 paper_test=5405
+(proposed) +name_recovery: N_adsh=8085 gvkey=8011 permno=7992 ibes=7992 paper_test=5474
+name_recovery_proposed=93
+paper_test_deterministic=5405/5520
+paper_test_incl_proposed=5474/5520

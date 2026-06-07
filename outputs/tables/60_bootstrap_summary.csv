@@ -1,0 +1,8 @@
+spec_id,AUC,auc_boot_se,ci_low,ci_high,n_boot_used,paper_anchor_auc
+S01_main_raw_all_paper_test,0.8139,0.0074,0.7994,0.8284,10000,0.6471
+S02_chen_drift_all_paper_test,0.8631,0.0068,0.8489,0.8757,2000,0.6509
+S03_raw_latest_per_analyst_paper_test,0.813,0.0076,0.7984,0.8277,2000,
+S04_raw_median_consensus_paper_test,0.7726,0.0073,0.7583,0.7869,2000,0.6362
+S05_raw_all_full_sample,0.8061,0.0063,0.7936,0.818,2000,
+S06_raw_all_exact_target_paper_test,0.8141,0.0074,0.7986,0.8283,2000,
+S07_raw_target_only_any_fpi_paper_test,0.7757,0.0089,0.7577,0.7928,2000,

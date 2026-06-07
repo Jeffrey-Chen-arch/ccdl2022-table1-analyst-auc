@@ -1,0 +1,5 @@
+S01_yiwei_raw_score_raw_label_main: AUC=0.8139 N=4164 anchor=0.6471
+S01b_paper_footnote_like_raw_score_drift_label: AUC=0.7404 N=3350 anchor=0.6471
+S02_paper_main_drift_score_drift_label: AUC=0.8631 N=3350 anchor=0.6509
+S04_yiwei_consensus_raw_score_raw_label: AUC=0.7726 N=4164 anchor=None
+S04b_paper_consensus_like_median_score_drift_label: AUC=0.7002 N=3350 anchor=0.6362

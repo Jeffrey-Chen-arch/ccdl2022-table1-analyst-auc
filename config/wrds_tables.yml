@@ -1,0 +1,18 @@
+# Candidate WRDS schemas/tables. Phase 3 (20_wrds_schema_discovery.py) introspects
+# information_schema and records which exist BEFORE any query hardcodes a table name.
+candidates:
+  compustat_company: ["comp.company"]
+  compustat_funda: ["comp.funda"]
+  ccm_link: ["crsp.ccmxpf_lnkhist", "crsp.ccmxpf_linktable", "crsp_a_ccm.ccmxpf_lnkhist"]
+  ibes_crsp_link: ["wrdsapps.ibcrsphist", "wrdsapps_link_crsp_ibes.ibcrsphist"]
+  ibes_actuals_adjusted: ["ibes.act_epsus", "tr_ibes.act_epsus"]
+  ibes_actuals_unadjusted: ["ibes.actu_epsus", "tr_ibes.actu_epsus"]
+  ibes_detail_adjusted: ["ibes.det_epsus", "tr_ibes.det_epsus"]
+  ibes_detail_unadjusted: ["ibes.detu_epsus", "tr_ibes.detu_epsus"]
+  ibes_summary: ["ibes.statsum_epsus", "tr_ibes.statsum_epsus"]
+
+# Columns the prior (April-22) pipeline confirmed exist (from AUC_results_tables 11_wrds_metadata):
+known_columns:
+  ibcrsphist: ["ticker", "permno", "ncusip", "sdate", "edate", "score"]
+  act_epsus: ["ticker", "cusip", "oftic", "cname", "pends", "anndats", "value", "measure", "pdicity", "curr_act", "usfirm", "actdats"]
+  det_epsus: ["ticker", "cusip", "oftic", "cname", "fpedats", "anndats", "revdats", "estimator", "analys", "value", "measure", "fpi", "usfirm", "curr", "curr_act"]

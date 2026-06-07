@@ -1,0 +1,6 @@
+spec_id,score_spec,y_label,sample,N,N_firms,increase_rate,mean_score,AUC,auc_boot_se,ci_low,ci_high,paper_anchor_auc,paper_anchor_label
+S01_raw_score_raw_label_main,raw_all_forecasts,actual_direction_raw,paper_test,4164,1726,0.6792,0.7313,0.8139,0.0074,0.7994,0.8284,0.6471,"MAIN spec (raw score / raw label); 64.71 reference only, not exact paper target"
+S01b_paper_footnote_like_raw_score_drift_label,raw_all_forecasts,actual_direction_drift,paper_test,3350,1360,0.5749,0.7339,0.7404,0.0084,0.7243,0.7564,0.6471,footnote 34 no-drift analyst prediction vs DRIFT-adjusted actual label
+S02_paper_main_drift_score_drift_label,drift_all_forecasts,actual_direction_drift,paper_test,3350,1360,0.5749,0.575,0.8631,0.0068,0.8489,0.8757,0.6509,Table 5 Panel B analyst benchmark (drift score / drift label)
+S04_consensus_raw_score_raw_label,raw_median_consensus,actual_direction_raw,paper_test,4164,1726,0.6792,0.7356,0.7726,0.0073,0.7583,0.7869,,Consensus diagnostic (raw/raw); NOT the paper 63.62
+S04b_paper_consensus_like_median_score_drift_label,raw_median_consensus,actual_direction_drift,paper_test,3350,1360,0.5749,0.74,0.7002,0.0078,0.6847,0.7145,0.6362,footnote 34 consensus/median forecast vs DRIFT-adjusted label

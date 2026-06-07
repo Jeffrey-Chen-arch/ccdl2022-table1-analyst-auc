@@ -1,0 +1,6 @@
+covered_only: AUC=0.8139 N=4164 missing=0
+missing_score_0_5_neutral: AUC=0.7851 N=5385 missing=1221
+missing_score_year_mean: AUC=0.7904 N=5385 missing=1221
+missing_score_global_mean: AUC=0.7889 N=5385 missing=1221
+missing_score_0: AUC=0.7315 N=5385 missing=1221
+missing_score_1: AUC=0.7298 N=5385 missing=1221

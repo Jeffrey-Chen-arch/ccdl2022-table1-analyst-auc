@@ -1,0 +1,231 @@
+# Specification ladder. ALL tunable choices live here; code must not be edited to "hit" an AUC.
+global:
+  seed: 20260606
+  bootstrap_reps: 10000
+  bootstrap_reps_fast: 1000
+  cluster_bootstrap_by: "cik"
+  positive_label: 1
+  tie_rule_actual_main: "non_increase"
+  tie_rule_forecast_main: "non_increase"
+  use_compustat_earnings_for_label: false
+  use_ibes_actuals_for_label: true
+
+sample:
+  source_anchor: "official_adsh"
+  adsh_file: "references/ccdl_package_extracted/adsh.txt"
+  expected_adsh_n: 8149
+  paper_test_filter_primary: "filed_calendar_2015q1_to_2018q1"
+  paper_test_start: "2015-01-01"
+  paper_test_end: "2018-03-31"
+  # The paper's R code splits train/test on the filing-year embedded in the accession number
+  # (adsh middle YY). We track BOTH filed_date and accession_year and report reconciliation.
+  paper_test_filter_alt: "accession_year_2015_to_2018"
+
+samples:
+  # Diagnostic samples for the late-filer timing issue (filed_date > formation_date).
+  # The official 8,149 anchor is NEVER reduced for the main spec; these are sensitivities only.
+  paper_test_exclude_late_filers:
+    inherit: paper_test
+    exclude_filed_after_formation: true
+
+sec:
+  quarters_to_load:
+    - "2012q2"
+    - "2012q3"
+    - "2012q4"
+    - "2013q1"
+    - "2013q2"
+    - "2013q3"
+    - "2013q4"
+    - "2014q1"
+    - "2014q2"
+    - "2014q3"
+    - "2014q4"
+    - "2015q1"
+    - "2015q2"
+    - "2015q3"
+    - "2015q4"
+    - "2016q1"
+    - "2016q2"
+    - "2016q3"
+    - "2016q4"
+    - "2017q1"
+    - "2017q2"
+    - "2017q3"
+    - "2017q4"
+    - "2018q1"
+  forms_allowed: ["10-K", "10-K/A"]
+  reporting_period_min: "2012-06-15"
+  filing_date_min: "2012-06-15"
+  filing_date_max: "2018-03-31"
+
+linking_samples:
+  deterministic_main:
+    use_ibes_ticker_column: "ibes_ticker"
+    description: "Main WRDS IBES-CRSP historical link route only (PERMNO -> IBES score<=2)"
+    include_in_primary_results: true
+  proposed_name_recovery_sensitivity:
+    use_ibes_ticker_column: "ibes_ticker_or_name_recovery"
+    description: "Diagnostic only; strict SEC-name -> IBES-cname recovery, pending manual review"
+    include_in_primary_results: false
+
+linking:
+  main:
+    cik_to_gvkey_rule: "cik_period_nearest_datadate"
+    ccm_linktypes: ["LC", "LU"]
+    ccm_linkprim: ["P", "C"]
+    ibes_crsp_score_max: 2
+    link_validity_date: "formation_date"
+  sensitivity:
+    ibes_crsp_score_max_values: [0, 1, 2, 3, 5, 6]
+    ccm_linktypes_extended: ["LC", "LU", "LS"]
+
+ibes_actuals:
+  table_basis_main_candidates:
+    adjusted:
+      actual_table_candidates: ["ibes.act_epsus", "tr_ibes.act_epsus"]
+      detail_table_candidates: ["ibes.det_epsus", "tr_ibes.det_epsus"]
+      split_adjustment_required: false
+    unadjusted:
+      actual_table_candidates: ["ibes.actu_epsus", "tr_ibes.actu_epsus"]
+      detail_table_candidates: ["ibes.detu_epsus", "tr_ibes.detu_epsus"]
+      split_adjustment_required: true
+  main_basis: "adjusted"
+  chen_candidate_basis: "unadjusted"
+  measure: "EPS"
+  annual_periodicity_values: ["A", "ANN"]
+  usfirm_values: [1, "1", true]
+  currency_main: "USD_OR_NULL"
+  period_match_main: "nearest_same_fye_within_31_days"
+  period_match_sensitivity:
+    - "exact_period_end"
+    - "month_end_normalized"
+    - "nearest_same_fye_within_7_days"
+    - "nearest_same_fye_within_31_days"
+  duplicate_actual_rule_main: "latest_announcement_date"
+  duplicate_actual_rule_sensitivity:
+    - "earliest_announcement_date"
+    - "latest_announcement_date"
+
+forecast_window:
+  formation_months_after_fye: 3
+  main_rule: "rolling_one_calendar_month_after_formation_exclusive_start"
+  sensitivity_rules:
+    - "rolling_one_calendar_month_after_formation_inclusive_start"
+    - "calendar_month_after_formation"
+    - "rolling_30_days_after_formation"
+  no_fixed_april_window_except_december_fye: true
+  max_formation_or_filed_date:
+    description: "Diagnostic only: window starts after max(FYE+3m, actual filed date)"
+
+forecast_matching:
+  measure: "EPS"
+  fpi_primary_values: ["1", 1]
+  target_period_main: "fpedats_nearest_target_actual_period_within_31_days"
+  target_period_sensitivity:
+    - "fpedats_exact_target_actual_period"
+    - "fpedats_month_end_normalized"
+    - "fpedats_nearest_within_7_days"
+    - "fpedats_nearest_within_31_days"
+  forecast_date_main: "anndats"
+  forecast_date_sensitivity: ["actdats"]
+  require_forecast_before_target_actual_announcement: true
+  require_base_actual_known_by_forecast_date: true
+
+forecast_aggregation:
+  main: "all_valid_individual_forecasts"
+  sensitivity:
+    - "latest_per_analyst"
+    - "earliest_per_analyst"
+    - "median_consensus_from_detail"
+    - "summary_consensus_if_available"
+
+directions:
+  raw_no_drift:
+    description: "task-specific main result"
+    actual_direction: "actual_eps_t1 > actual_eps_t"
+    forecast_direction: "forecast_eps_t1 > actual_eps_t"
+  chen_drift:
+    description: "Chen paper Section 4.2.3 diagnostic"
+    drift_years: 4
+    drift_formula: "mean_past_four_annual_eps_changes"
+    require_full_four_prior_changes: true
+    actual_direction: "actual_eps_t1 - actual_eps_t - drift_t > 0"
+    forecast_direction: "forecast_eps_t1 - actual_eps_t - drift_t > 0"
+  chen_drift_relaxed:
+    description: "diagnostic only"
+    min_prior_changes: 2
+
+specs:
+  S01_main_raw_adjusted_all:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+    actual_period_match: "nearest_same_fye_within_31_days"
+    forecast_target_match: "fpedats_nearest_target_actual_period_within_31_days"
+  S02_chen_diagnostic_drift_adjusted_all:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "chen_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S03_no_drift_latest_per_analyst:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "latest_per_analyst"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S04_no_drift_consensus_median:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "median_consensus_from_detail"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S05_unadjusted_split_corrected_raw_all:
+    sample: "paper_test"
+    eps_basis: "unadjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S06_window_calendar_month_raw_all:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "calendar_month_after_formation"
+    link_score_max: 2
+  S07_link_score6_raw_all:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 6
+  S08_full_8149_raw_all:
+    sample: "full_8149"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S09_exclude_filed_after_formation:
+    sample: "paper_test_exclude_late_filers"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "rolling_one_calendar_month_after_formation_exclusive_start"
+    link_score_max: 2
+  S10_window_after_max_formation_or_filed_date:
+    sample: "paper_test"
+    eps_basis: "adjusted"
+    direction: "raw_no_drift"
+    forecast_aggregation: "all_valid_individual_forecasts"
+    forecast_window: "max_formation_or_filed_date"
+    link_score_max: 2

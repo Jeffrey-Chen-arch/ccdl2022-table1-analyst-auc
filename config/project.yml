@@ -1,0 +1,31 @@
+# Project-level paths and constants. Single source of truth for the pipeline.
+# `root` is informational — actual ROOT is resolved at runtime from src/ccdl_auc/paths.py.
+root: "<project_root>"
+
+paths:
+  references: "references"
+  ccdl_extracted: "references/ccdl_package_extracted"
+  data_raw: "data/raw"
+  sec_fsds: "data/raw/sec_fsds"
+  wrds_extracts: "data/raw/wrds_extracts"
+  interim: "data/interim"
+  processed: "data/processed"
+  metadata: "data/metadata"
+  outputs_tables: "outputs/tables"
+  outputs_figures: "outputs/figures"
+  outputs_audit: "outputs/audit"
+  outputs_logs: "outputs/logs"
+  outputs_memo: "outputs/memo"
+
+source_files:
+  ccdl_zip: "references/CCDL-datasheet-code-and-identifiers.zip"
+  online_appendix: "references/CCDL-online-appendix.pdf"
+  paper_pdf: "references/Chen_Cho_Dou_Lev_2022_JAR.pdf"
+  adsh_txt: "references/ccdl_package_extracted/adsh.txt"
+
+run_log: "outputs/logs/pipeline_run_log.csv"
+
+sec:
+  user_agent_env: "SEC_USER_AGENT"
+  max_requests_per_second: 8        # SEC limit is 10/s; stay conservative.
+  fsds_url_template: "https://www.sec.gov/files/dera/data/financial-statement-data-sets/{q}.zip"

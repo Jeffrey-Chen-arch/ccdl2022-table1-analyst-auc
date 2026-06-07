@@ -1,0 +1,4 @@
+metric,value
+annual_eps_rows_after_currency_filter,27144
+value_missing_dropped,1673
+rows_after_nonmissing_value_filter,25471
